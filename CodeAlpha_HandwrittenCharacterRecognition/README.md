@@ -193,7 +193,7 @@ After training, these files are saved in `utils/`:
 
 ## 👨‍💻 Author
 
-**Saran Vivek S V**  
+**Saran Ragul N**  
 Machine Learning Intern — CodeAlpha
 
 ---
